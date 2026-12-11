@@ -9,11 +9,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Dheeraj-2022&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
-  <a href="https://github.com/Dheeraj-2022?tab=followers"><img src="https://img.shields.io/github/followers/Dheeraj-2022?label=Followers&style=flat&color=success" alt="followers"/></a>
-  <img src="https://img.shields.io/badge/Bengaluru-India-orange?style=flat&logo=googlemaps&logoColor=white" alt="location"/>
-</p>
 
 ---
 
