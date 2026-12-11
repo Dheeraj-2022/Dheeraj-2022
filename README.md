@@ -1,84 +1,235 @@
-<h1 align="center">Hi 👋, I'm S.Dheeraj Reddy</h1>
-<h3 align="center">Data science and Software Engineering enthusiast</h3>
-
-- 👯 I’m interested in a technical internship. 
-- I'm like to work in projects related to Machine learning,Deep learning and Software Development
-
-
-
-- 👨‍💻 All of my projects are available at [https://github.com/Dheeraj-2022](https://github.com/Dheeraj-2022)
-
-
-
-
-
-
-<## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px"> Connect with me
+<!-- ===================== HEADER ===================== -->
 <p align="center">
-	<a href="mailto:dheerureddy.s03@gmail.com"><img img src="https://img.shields.io/badge/gmail-%23EA4335.svg?style=plastic&logo=gmail&logoColor=white" alt="Gmail"/></a>
-	<a href="https://github.com/Dheeraj-2022"><img src="https://img.shields.io/badge/github-%23181717.svg?style=plastic&logo=github&logoColor=white" alt="GitHub"/></a>
-	<a href="https://wa.me/7842543907"><img src="https://img.shields.io/badge/whatsapp-%2325D366.svg?style=plastic&logo=whatsapp&logoColor=white" alt="Whatsapp"/></a>
-	<a href="https://www.linkedin.com/in/dheerajreddy20/"><img src="https://img.shields.io/badge/linkedin-%230A66C2.svg?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=S%20Dheeraj%20Reddy&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20AI%2FML%20%40%20Siemens&descAlignY=58&descSize=18" alt="header"/>
 </p>
  
- ## 🛠️ My Skills
-
-### 👉 Programming languages
-
-<p align="center"> 
-  &emsp; 
-  <a href="https://www.cprogramming.com/" target="_blank"> 
-    <img alt="C" src="https://img.shields.io/badge/C%20-%232370ED.svg?style=plastic&logo=c&logoColor=white">
-  </a> 
-  &emsp;
-   <a href="https://www.python.org" target="_blank">
-    <img alt="Python" src="https://img.shields.io/badge/Python%20-%2314354C.svg?style=plastic&logo=python&logoColor=white">
-  </a>
- &emsp;
-   <a href="https://www.java.com" target="_blank">
-    <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white">
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+LangGraph+multi-agent+systems+%F0%9F%A4%96;RAG+%2B+Knowledge+Graphs+across+100%2B+repos+%F0%9F%A7%A0;GPU-accelerated+hybrid+search+on+H100s+%E2%9A%A1;FastAPI+microservices+%7C+React+%7C+Kubernetes+%F0%9F%9A%80;Always+learning+Data+Science+%26+AI+%F0%9F%93%8A" alt="Typing SVG" />
   </a>
 </p>
-
-### 👉 Frontend Development
-<p align="center"> 
-  &emsp; 
-  <a href="https://www.w3.org/html/" target="_blank"> 
-   <img alt="HTML" src="https://img.shields.io/badge/HTML5%20-%23E34F26.svg?style=plastic&logo=html5&logoColor=white">
-  </a>   
-  &emsp;
-  <a href="https://www.w3schools.com/css/" target="_blank">
-    <img alt="CSS" src="https://img.shields.io/badge/CSS%20-%231572B6.svg?style=plastic&logo=css3&logoColor=white">
-  </a> 
-  &emsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> 
-     <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?style=plastic&logo=javascript&logoColor=black">
-   </a>
-</p>
-
- ### 👉 Software & Tools
  
 <p align="center">
-  &emsp;
-    <a href="#"><img alt="Git" src="https://img.shields.io/badge/Git%20-%23F05033.svg?style=plastic&logo=git&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img alt="GitHub" src="https://img.shields.io/badge/github-%23181717.svg?style=plastic&logo=github&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img alt="Stack Overflow" src="https://img.shields.io/badge/-Stack%20Overflow-FE7A16?style=plastic&logo=stack-overflow&logoColor=white"></a>
-  
-
-### 👉 Competitive Programming & Problem Solving
+  <img src="https://komarev.com/ghpvc/?username=Dheeraj-2022&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
+  <a href="https://github.com/Dheeraj-2022?tab=followers"><img src="https://img.shields.io/github/followers/Dheeraj-2022?label=Followers&style=flat&color=success" alt="followers"/></a>
+  <img src="https://img.shields.io/badge/Bengaluru-India-orange?style=flat&logo=googlemaps&logoColor=white" alt="location"/>
+</p>
+ 
+---
+ 
+## 🧑‍💻 About Me
+ 
+```python
+class DheerajReddy:
+    def __init__(self):
+        self.role       = "Software Engineer – AIML @ Siemens"
+        self.side_role  = "Generative AI Engineer (part-time) @ Singularity Research Labs"
+        self.location   = "Bengaluru, India 🇮🇳"
+        self.education  = ["B.E. Information Science – BMSIT&M (2025)",
+                           "Data Science & AI – IIT Ropar (2026)"]
+        self.focus      = ["Multi-Agent Systems", "RAG / GraphRAG", "LLM Inference",
+                           "Cloud-native Microservices", "Data Science & Analytics"]
+        self.fun_fact   = "I turned a manual record-matching workflow into a ~5x faster GPU pipeline ⚡"
+ 
+    def say_hi(self):
+        return "Thanks for dropping by — let's build something intelligent together! 🚀"
+```
+ 
+- 🔭 Currently building **LangGraph multi-agent workflows** and an enterprise **knowledge-management + RAG platform** at Siemens
+- 🌱 Exploring **product analytics, experimentation & data science**
+- 💬 Ask me about **LLMs, RAG, Knowledge Graphs, FastAPI, or MLOps**
+- 📫 Reach me at **s.dheerajreddy8@gmail.com**
+ 
+---
+ 
+## 💼 Experience
+ 
+<details open>
+<summary><b>🏢 Siemens — Software Engineer, AIML</b> &nbsp;|&nbsp; <i>Aug 2025 – Present · Bangalore</i></summary>
+<br>
+ 
+- 🤖 Owned end-to-end **LangGraph multi-agent workflows** (memory, tool calling, routing) across **15+ enterprise AI workflows** → **60% less manual intervention**
+- 🧠 Built and productionized a distributed **knowledge-management & RAG platform** spanning **100+ engineering repositories** (knowledge graphs + vector DBs + LLMs)
+- ⚡ Engineered a **GPU-accelerated hybrid retrieval pipeline** (semantic embeddings + BM25) on **NVIDIA H100s**, processing **1–5M records** → **~5× faster** than the manual workflow
+- 🚀 Optimized LLM & deep-learning inference with PyTorch → **30% better inference efficiency**
+- 🛠️ Designed **FastAPI microservices** on PostgreSQL and full-stack prototypes in React/TypeScript; contributed to CI/CD pipelines
+ 
+</details>
+ 
+<details>
+<summary><b>🧪 Singularity Research Labs — Generative AI Engineer (Part-time)</b> &nbsp;|&nbsp; <i>Jan 2026 – Present</i></summary>
+<br>
+ 
+- Working on Generative AI systems and LLM-powered applications
+ 
+</details>
+ 
+<details>
+<summary><b>⚙️ Automation Anywhere — Software Engineering Intern</b> &nbsp;|&nbsp; <i>Apr 2025 – Jul 2025 · Bangalore</i></summary>
+<br>
+ 
+- Built reusable backend automation services (Python, TypeScript, Cypress, REST APIs) → **25% less manual testing**, **30% faster execution**
+- Identified **40+ critical defects** and contributed to **2 production releases** with a **98% success rate**
+ 
+</details>
+ 
+<details>
+<summary><b>🌿 Innomatics Research Labs — Data Science Intern</b> &nbsp;|&nbsp; <i>Feb 2023 – Jun 2023 · Remote</i></summary>
+<br>
+ 
+- Built a deep-learning **plant disease detection** model → [Plant_Disease_Detection](https://github.com/Dheeraj-2022/Plant_Disease_Detection)
+ 
+</details>
+ 
+---
+ 
+## 🚀 Featured Projects
+ 
+<table>
+<tr>
+<td width="50%" valign="top">
+ 
+### 🛰️ NetResolve AI
+**AI-Powered Network Bug Triage & Remediation**
+ 
+Multi-agent workflow using **Google Vertex AI, Google ADK, LangChain, Kafka & RAG** to triage RDMA and kernel failures. FastAPI backend + React frontend, deployed on **Google Cloud Run**.
+ 
+- 🎯 **95%** fault-localization accuracy
+- 📈 **40%** better prioritization (NLP + XGBoost)
+- ⏱️ **35%** faster incident resolution via Ansible remediation
+- 🛠️ **60%** less manual debugging effort
+ 
+<a href="https://github.com/Dheeraj-2022/NetResolve-AI"><img src="https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github" /></a>
+<a href="https://netresolve-backend-525398472123.asia-south1.run.app/"><img src="https://img.shields.io/badge/Live%20Demo-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" /></a>
+ 
+</td>
+<td width="50%" valign="top">
+ 
+### 🌿 Plant Disease Detection
+**Deep Learning · Computer Vision**
+ 
+Deep-learning model that classifies plant leaf diseases from images, helping spot crop problems early.
+ 
+- 🖼️ Image classification with CNNs
+- 🌾 Built during the Innomatics Research Labs internship
+ 
+<a href="https://github.com/Dheeraj-2022/Plant_Disease_Detection"><img src="https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github" /></a>
+ 
+</td>
+</tr>
+</table>
  
 <p align="center">
-  &emsp;
-    <a href="#"><img alt = "Leetcode" src="https://img.shields.io/badge/leetcode%20-%23FFA116.svg?style=plastic&logo=leetcode&logoColor=black" /></a>
-  &emsp;
-    <a href="#"><img alt = "Huckerrank" src="https://img.shields.io/badge/hackerrank-%232EC866.svg?style=plastic&logo=hackerrank&logoColor=white" /></a>
+  <a href="https://github.com/Dheeraj-2022?tab=repositories"><img src="https://img.shields.io/badge/See%20all%20repositories-0e75b6?style=for-the-badge&logo=github" /></a>
 </p>
-
-
-
-
-
-
- ![View Count](https://komarev.com/ghpvc/?username=Dheeraj-2022)
+ 
+---
+ 
+## 🛠️ Tech Stack
+ 
+<details open>
+<summary><b>💻 Languages</b></summary>
+<br>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
+</details>
+ 
+<details open>
+<summary><b>🤖 AI / ML & GenAI</b></summary>
+<br>
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Vertex%20AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/NVIDIA%20CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+</p>
+<sub>RAG · GraphRAG · Multi-Agent Systems · Knowledge Graphs · Semantic Search · PEFT · NLP</sub>
+</details>
+ 
+<details>
+<summary><b>🌐 Full Stack</b></summary>
+<br>
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white"/>
+</p>
+</details>
+ 
+<details>
+<summary><b>☁️ Cloud & DevOps</b></summary>
+<br>
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
+</details>
+ 
+<details>
+<summary><b>🗄️ Databases & Vector Stores</b></summary>
+<br>
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
+</p>
+</details>
+ 
+---
+ 
+## 🏅 Certifications
+ 
+| | Certification | Issuer |
+|:-:|---|---|
+| 🤖 | Generative AI with LLMs | DeepLearning.AI & AWS |
+| 🧠 | TensorFlow Developer | DeepLearning.AI |
+| 📊 | Complete Data Science Bootcamp | 365 Careers |
+| 🐍 | Machine Learning with Python | freeCodeCamp |
+ 
+---
+ 
+## 📈 GitHub Stats
+ 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Dheeraj-2022&theme=tokyonight&hide_border=true&hide_current_streak=true" alt="GitHub contributions and longest streak"/>
+</p>
+ 
+---
+ 
+## 🤝 Connect With Me
+ 
+<p align="center">
+  <a href="mailto:s.dheerajreddy8@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/dheerajreddy20/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/Dheeraj-2022"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://wa.me/917842543907"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+</p>
+ 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="footer"/>
+</p>
+ 
